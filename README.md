@@ -4,7 +4,7 @@ Aplikasi katalog *e-commerce* berbasis **Flutter** dan **Dart** yang dikembangka
 
 ---
 
-## Ringkasan Pengembangan (UTS → UAS)
+## Ringkasan Pengembangan (UAS)
 
 * **Pertahankan dari UTS:** Pengambilan daftar produk dinamis via HTTP GET, konversi JSON ke *class model* Dart, penanganan status `FutureBuilder` (*loading*, *success*, *error*), pencarian *real-time*, halaman detail produk, dan keranjang belanja.
 * **Penambahan di UAS:**
@@ -18,7 +18,7 @@ Aplikasi katalog *e-commerce* berbasis **Flutter** dan **Dart** yang dikembangka
 
 ## Fitur Utama & Cara Penggunaan
 
-### 1. Katalog Produk & Pencarian (`CatalogPage` — `lib/main.dart`)
+### 1. Katalog Produk & Pencarian (`CatalogPage`  `lib/main.dart`)
 * **Fungsi:** Menampilkan rekomendasi produk dalam *grid* responsif, mendukung pencarian instan, pengurutan, dan *badge* jumlah item pada ikon keranjang.
 * **Cara penggunaan:**
   1. Buka aplikasi; secara otomatis berada di tab **Katalog**.
@@ -27,7 +27,7 @@ Aplikasi katalog *e-commerce* berbasis **Flutter** dan **Dart** yang dikembangka
   4. Tekan ikon **hati** di pojok kartu untuk *toggle* wishlist tanpa keluar dari katalog, atau klik kartu untuk membuka `DetailPage`.
   5. Tekan ikon **keranjang** di kanan atas untuk masuk ke rute `/cart`.
 
-### 2. Eksplorasi Kategori API & Filter Harga (`CategoryPage` — `lib/category_page.dart`)
+### 2. Eksplorasi Kategori API & Filter Harga (`CategoryPage`  `lib/category_page.dart`)
 * **Fungsi:** Memuat daftar kategori dari API secara asinkron, mengambil produk berdasarkan *slug* kategori terpilih, dan menyaringnya berdasarkan batas harga.
 * **Cara penggunaan:**
   1. Pindah ke tab **Kategori** (via `NavigationRail`, `BottomNavigationBar`, atau tombol *Kategori* di *header* lebar).
@@ -35,7 +35,7 @@ Aplikasi katalog *e-commerce* berbasis **Flutter** dan **Dart** yang dikembangka
   3. Geser **Batas Harga** untuk menyaring produk yang tampil pada *grid*.
   4. Klik produk untuk melihat rinciannya di `DetailPage`.
 
-### 3. Rincian Produk, Galeri & Aksi Pembelian (`DetailPage` — `lib/detail_page.dart`)
+### 3. Rincian Produk, Galeri & Aksi Pembelian (`DetailPage`  `lib/detail_page.dart`)
 * **Fungsi:** Menampilkan galeri gambar interaktif, harga sesuai pengaturan kurs, pemilih kuantitas, spesifikasi/deskripsi di bagian bawah, serta aksi keranjang, *Beli Sekarang*, dan *wishlist*.
 * **Cara penggunaan:**
   1. Klik salah satu *thumbnail* di bawah gambar utama untuk mengganti gambar pratinjau.
@@ -44,7 +44,7 @@ Aplikasi katalog *e-commerce* berbasis **Flutter** dan **Dart** yang dikembangka
   4. Tekan **Beli Sekarang** untuk langsung membuat invoice pesanan baru (`INV-...`) dan membuka dialog konfirmasi dengan tautan ke **Riwayat Pesanan**.
   5. Gunakan tombol hati di *AppBar* atau tombol **Wishlist** untuk menyimpan/menghapus produk favorit.
 
-### 4. Keranjang Belanja & Checkout (`CartPage` — `lib/cart_page.dart`)
+### 4. Keranjang Belanja & Checkout (`CartPage`  `lib/cart_page.dart`)
 * **Fungsi:** Mengelola kuantitas item, menghitung subtotal dan total pembayaran secara reaktif, serta memproses *checkout* menjadi catatan pesanan.
 * **Cara penggunaan:**
   1. Buka `/cart` dari ikon keranjang di *header*/*AppBar* atau pintasan di **Profil**.
@@ -52,19 +52,19 @@ Aplikasi katalog *e-commerce* berbasis **Flutter** dan **Dart** yang dikembangka
   3. Periksa **Total Pembayaran** di *bottom bar*, lalu tekan **Checkout**.
   4. Pada dialog **Checkout Berhasil**, pilih **Lihat Pesanan** untuk berpindah ke `/orders`.
 
-### 5. Wishlist (`WishlistPage` — `lib/wishlist_page.dart`)
+### 5. Wishlist (`WishlistPage`  `lib/wishlist_page.dart`)
 * **Fungsi:** Menyimpan daftar produk yang ditandai favorit dari halaman mana pun dan memudahkan pemindahan ke keranjang.
 * **Cara penggunaan:**
   1. Buka tab **Wishlist** (atau rute `/wishlist`).
   2. Klik ikon keranjang pada item untuk memindahkannya ke keranjang, klik ikon hapus untuk mengeluarkannya, atau klik kartu untuk membuka `DetailPage`.
 
-### 6. Riwayat Pesanan (`OrdersPage` — `lib/orders_page.dart`)
+### 6. Riwayat Pesanan (`OrdersPage`  `lib/orders_page.dart`)
 * **Fungsi:** Menampilkan daftar transaksi yang berhasil dibuat melalui *Checkout* keranjang maupun *Beli Sekarang* selama sesi aplikasi berjalan.
 * **Cara penggunaan:**
   1. Buka tab **Pesanan** (atau rute `/orders`).
   2. Tinjau nomor invoice (`INV-...`), status (`Diproses`), rincian item beserta kuantitasnya, dan total pembayaran.
 
-### 7. Profil & Pengaturan (`ProfilePage` — `lib/profile_page.dart`)
+### 7. Profil & Pengaturan (`ProfilePage`  `lib/profile_page.dart`)
 * **Fungsi:** Menampilkan ringkasan aktivitas akun serta mengubah preferensi tampilan yang berdampak langsung ke seluruh halaman via `StoreState`.
 * **Cara penggunaan:**
   1. Buka tab **Profil** (atau rute `/profile`).
